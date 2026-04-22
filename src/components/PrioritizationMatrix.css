@@ -1,0 +1,101 @@
+.matrix-wrapper {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.matrix-header-text {
+    text-align: center;
+}
+
+.matrix-header-text h2 {
+    margin: 0 0 0.5rem 0;
+    color: var(--text-main);
+}
+
+.matrix-header-text p {
+    margin: 0;
+    color: var(--text-dim);
+}
+
+.matrix-grid {
+    display: grid;
+    /* 1st col for row headers, 3 cols for data */
+    grid-template-columns: 180px 1fr 1fr 1fr;
+    gap: 1rem;
+    align-items: stretch;
+}
+
+.matrix-col-header,
+.matrix-row-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+    font-weight: 600;
+    color: var(--text-dim);
+    font-size: 0.9rem;
+    border-style: dashed;
+    /* Differentiate headers from actionable cards */
+}
+
+.matrix-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1.5rem;
+    gap: 1rem;
+}
+
+.matrix-content h4 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.1rem;
+    color: var(--text-main);
+}
+
+.matrix-content p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--text-dim);
+    line-height: 1.4;
+}
+
+/* Map cell classes dynamically to the CSS variables defined in index.css */
+.cell-tier1 {
+    border-top: 3px solid var(--tier1);
+}
+
+.cell-tier1 .matrix-icon {
+    color: var(--tier1);
+}
+
+.cell-tier2 {
+    border-top: 3px solid var(--tier2);
+}
+
+.cell-tier2 .matrix-icon {
+    color: var(--tier2);
+}
+
+.cell-tier3 {
+    border-top: 3px solid var(--tier3);
+}
+
+.cell-tier3 .matrix-icon {
+    color: var(--tier3);
+}
+
+.cell-danger {
+    border-top: 3px solid var(--danger);
+}
+
+.cell-danger .matrix-icon {
+    color: var(--danger);
+}
