@@ -98,4 +98,4 @@
 
 .cell-danger .matrix-icon {
     color: var(--danger);
-}
+}.matrix-chip:hover { background: rgba(255,255,255,0.2) !important; transform: translateX(2px); }

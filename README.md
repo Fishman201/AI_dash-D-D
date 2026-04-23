@@ -1,16 +1,44 @@
-# React + Vite
+# Global AI Governance Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the **Global AI Governance Dashboard**, a high-fidelity React application designed to streamline the intake, assessment, and prioritization of AI initiatives.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+*   **Intake Drag & Drop:** Drop `.txt` or `.md` project briefs to automatically extract key values using an API parsing engine.
+*   **Form Auto-Population:** Extracted text intelligently fills a comprehensive 9-section framework.
+*   **Missing Field Alerts:** Important missing required fields visually flash to attract user attention.
+*   **Strategic Prioritization Matrix:** Automatically categorizes submitted initiatives based on Feasibility and Value scores into strategic workstreams (e.g., Quick Wins, Major Projects).
+*   **Value vs. Feasibility Chart:** An interactive Bubble Chart mapping all submissions, with sizes representing overall priority scores.
 
-## React Compiler
+## Sections Assessed
+1. Identification & Basic Info
+2. Governance Roles (Business, Technical, Risk, Data)
+3. Data Sources, Privacy & Security
+4. Autonomy & Agentic Assessment
+5. Collaboration & Jurisdiction
+6. Compliance & Prohibited Use
+7. Committee Steering (Scoring)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
 
-## Expanding the ESLint configuration
+1.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+2.  **Start the Dev Server:**
+    ```bash
+    npm run dev
+    ```
+3.  **Local API Setup (Optional):**
+    For complete drag-and-drop file parsing, you will need to run the application using Vercel CLI to utilize the serverless functions in the `api/` directory:
+    ```bash
+    npx vercel dev
+    ```
+    *Note: If running purely via `npm run dev`, a built-in client-side fallback will simulate the extraction locally.*
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+*   **Frontend:** React 19, Vite, Framer Motion
+*   **Charting:** Recharts
+*   **Icons:** Lucide-React
+*   **Backend (Serverless):** Vercel Node.js Functions
+*   **File Parsing:** Mammoth.js (for DOCX support)
